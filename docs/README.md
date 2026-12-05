@@ -37,6 +37,7 @@ consuming surface is.
 | [quic-transport](quic-transport/architecture.md) | QUIC, mTLS, connection and stream pools, revocation, the node registry |
 | [wire-protocol](wire-protocol/architecture.md) | the binary wire format and the two version namespaces |
 | [log-storage](log-storage/architecture.md) | the 16-shard WAL, the `LogDB` interface, recovery, compaction, repair |
+| [p2p-control-plane](p2p-control-plane/architecture.md) | proposed: this library's part of the P2P control plane, the stated fault model (disk rollback included) and a formal model of membership change |
 | [snapshots](snapshots/architecture.md) | creation, streaming, import/export, re-encryption |
 | [state-machines](state-machines/architecture.md) | the three interfaces you implement, the RSM adapter, the reference KV backends |
 | [client-sessions](client-sessions/architecture.md) | at-most-once proposal delivery |
